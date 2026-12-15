@@ -1,42 +1,37 @@
 <div align="center">
 
-# 👋 Hi there, I'm Aoi Kiyora! 🌸
+<img src="https://i.postimg.cc/sxG3ZjQj/Female.png" width="140" alt="Ảnh đại diện của Aoi Kiyora" />
 
-**Anime Enthusiast • osu! Circle Clicker • Casual Developer**
+# Aoi Kiyora
 
-[🌐 Visit My Website](https://aoikiyora.github.io/)
+Mình làm bot Discord và trang web bằng JavaScript.<br />
+*Thank you for stopping by ♡*
 
----
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://www.discord.com/invite/hxrQ4PTkWA)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@AoiKiyora)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@aoikiyora)
+[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://www.twitch.tv/aoi_kiyora)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/AoiKiyora)
+[![ZyPage](https://img.shields.io/badge/ZyPage-8FB8FF?style=flat-square)](https://zypage.com/aoikiyora)
 
 </div>
 
-<img src="assets/Rintaro%20Tsumugi.jpg" width="280" align="right" alt="Rintaro Tsumugi" style="border-radius: 10px; margin-left: 15px;">
+## Dự án
 
-### 👨‍💻 About Me
+| Dự án | Mô tả | Công nghệ |
+|---|---|---|
+| **Bot nhạc Discord** | Phát nhạc từ YouTube, Spotify, SoundCloud hoặc file đính kèm. Dùng lệnh `/play`, điều khiển bằng nút bấm: tạm dừng, chuyển bài, trộn, lặp, tự phát. | Node.js, discord.js, ZiPlayer |
+| **KIRA** | Website tiếng Việt để khám phá anime, xem lịch và quản lý danh sách cá nhân. Hiện chạy bằng dữ liệu minh họa. | Node.js thuần, REST API |
+| **Trang cá nhân** | Trang giới thiệu có nền video, tuyết rơi, card nghiêng theo chuột và trình phát nhạc. | HTML, CSS, JavaScript |
 
-I'm a casual developer who loves coding, watching anime, and clicking circles in **osu!**. I enjoy exploring modern tech, experimenting with personal projects, and constantly learning new things one line of code (or one beatmap) at a time. 🎮⚡
+## Công cụ
 
-* 💻 **Exploring:** Modern Web Development, UI/UX, & Database Management
-* 🎯 **osu! Main:** Rapid Trigger Keyboard & Tablet Playstyle
-* 🌸 **Vibe:** Coding with anime OSTs on loop
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![discord.js](https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 
-<br clear="right">
+## Liên hệ
 
----
-
-### 🌐 Tech Stack & Tools
-
-**Languages & Frameworks**
-![](https://skillicons.dev/icons?i=html,css,js,nodejs,python,java,express,bootstrap)
-
-**Tools & Environment**
-![](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman)
-
----
-
-### 🎯 osu! Stats & Setup
-
-```text
-Playstyle : Tablet + Keyboard (AULA HERO 68 - Rapid Trigger 0.6mm / AP 0.4mm)
-Mode      : osu!standard
-Status    : See you next time! ⭕
+Muốn trò chuyện hoặc góp ý về dự án, bạn ghé [server Discord](https://www.discord.com/invite/hxrQ4PTkWA) của mình nhé.
